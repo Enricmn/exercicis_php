@@ -1,0 +1,50 @@
+[
+    {
+        "nom": "Enric",
+        "cognoms": "Puto Amo",
+        "naixement": "2001-03-14",
+        "telefon": "600111222",
+        "correu": "enric@jviladoms.cat",
+        "usuari": "enricp",
+        "carrer": "Carrer Major, 12, 2n 1a",
+        "poblacio": "Vilafranca del Penedès",
+        "cp": "08720",
+        "tipus": "particular",
+        "origen": "xarxes",
+        "butlleti": "Si",
+        "condicions": "Si",
+        "registre": "29/11/2026 19:54"
+    },
+    {
+        "nom": "Victor",
+        "cognoms": "Reig Nomeacuerdo",
+        "naixement": "2001-03-14",
+        "telefon": "600111222",
+        "correu": "victor@jviladoms.cat",
+        "usuari": "victorr",
+        "carrer": "Plaça de la Vila, 3",
+        "poblacio": "Girona",
+        "cp": "17001",
+        "tipus": "empresa",
+        "origen": "amics",
+        "butlleti": "No",
+        "condicions": "Si",
+        "registre": "29/11/2026 19:54"
+    },
+    {
+        "nom": "Pau",
+        "cognoms": "Medina Vázquez",
+        "naixement": "2001-03-14",
+        "telefon": "600111222",
+        "correu": "pau@jviladoms.cat",
+        "usuari": "paum",
+        "carrer": "Avinguda Catalunya 45",
+        "poblacio": "Lleida",
+        "cp": "25001",
+        "tipus": "particular",
+        "origen": "xarxes",
+        "butlleti": "Si",
+        "condicions": "Si",
+        "registre": "29/11/2026 19:54"
+    }
+]

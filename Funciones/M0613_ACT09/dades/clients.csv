@@ -1,0 +1,4 @@
+nom,cognoms,naixement,telefon,correu,usuari,carrer,poblacio,cp,tipus,origen,butlleti,condicions,registre
+Enric,"Puto Amo",2001-03-14,600111222,enric@jviladoms.cat,enricp,"Carrer Major, 12, 2n 1a","Vilafranca del Penedès",08720,particular,xarxes,Si,Si,"29/11/2026 19:54"
+Victor,"Reig Nomeacuerdo",2001-03-14,600111222,victor@jviladoms.cat,victorr,"Plaça de la Vila, 3",Girona,17001,empresa,amics,No,Si,"29/11/2026 19:54"
+Pau,"Medina Vázquez",2001-03-14,600111222,pau@jviladoms.cat,paum,"Avinguda Catalunya 45",Lleida,25001,particular,xarxes,Si,Si,"29/11/2026 19:54"
