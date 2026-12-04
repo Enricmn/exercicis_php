@@ -1,0 +1,149 @@
+body {
+  max-width: 520px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+  font-family: Arial, sans-serif;
+  background: #eef2f1;
+  color: #222;
+}
+
+form, table, ul {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,.1);
+}
+
+form {
+  padding: 1.5rem;
+}
+
+fieldset {
+  border: 1px solid #cfd8d6;
+  border-radius: 6px;
+  padding: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+legend {
+  font-weight: bold;
+  color: #2E7D6B;
+  padding: 0 .4rem;
+}
+
+label {
+  display: block;
+  margin-top: .7rem;
+  margin-bottom: .2rem;
+}
+
+input[type="text"], input[type="email"], input[type="password"],
+input[type="date"], input[type="tel"], select {
+  width: 100%;
+  padding: .5rem;
+  box-sizing: border-box;
+  border: 1px solid #bbb;
+  border-radius: 4px;
+}
+
+input:focus, select:focus {
+  outline: none;
+  border-color: #2E7D6B;
+}
+
+button {
+  width: 100%;
+  padding: .7rem;
+  background: #2E7D6B;
+  color: white;
+  font-size: 1rem;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1B4D42;
+}
+
+h2 {
+  color: #2E7D6B;
+}
+
+ul {
+  padding: 1rem 1rem 1rem 2rem;
+  color: #b3261e;
+}
+
+a {
+  color: #2E7D6B;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  overflow: hidden;
+}
+
+th, td {
+  padding: .6rem;
+  text-align: left;
+}
+
+th {
+  background: #2E7D6B;
+  color: white;
+}
+
+tr:nth-child(even) td {
+  background: #F4F7F7;
+}
+
+header {
+  text-align: center;
+}
+
+header img {
+  width: 160px;
+  height: 160px;       /* act 9: la foto nova es vertical, la deixo quadrada */
+  object-fit: cover;   /* retalla sense deformar */
+  object-position: center 35%;
+  border-radius: 8px;
+}
+
+/* capçalera amb el salut de l usuari (act 8) */
+header .usuari { margin-top: .4rem; font-size: .9rem; }
+header .usuari a { color: #EFBD2A; text-decoration: none; font-weight: bold; }
+
+/* act 9: la taula de clients te moltes columnes, que faci scroll i no trenqui la pagina */
+.taula-ampla {
+  overflow-x: auto;
+  margin-bottom: 1rem;
+  /* surt de la columna de 520px i agafa el 96% de la pantalla */
+  width: 96vw;
+  margin-left: calc(50% - 48vw);
+  display: flex;
+  justify-content: safe center;
+}
+
+.taula-ampla table {
+  border-collapse: collapse;
+  font-size: .85rem;
+  white-space: nowrap;
+}
+
+.taula-ampla th, .taula-ampla td {
+  padding: .4rem .6rem;
+  border-bottom: 1px solid #e0e6e4;
+  text-align: left;
+}
+
+.cercador {
+  margin-bottom: 1rem;
+}
+
+/* act 10: marca dels correus no valids a la taula de clients */
+.avis {
+  color: #b3261e;
+  font-size: .8rem;
+  font-weight: bold;
+}

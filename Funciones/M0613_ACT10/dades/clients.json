@@ -1,0 +1,23 @@
+[
+    {
+        "nom": "Enric",
+        "cognoms": "Puto Amo",
+        "correu": "enric@jviladoms.cat",
+        "telefon": "600111222",
+        "poblacio": "Vilafranca del Penedès"
+    },
+    {
+        "nom": "Victor",
+        "cognoms": "Reig Nomeacuerdo",
+        "correu": "victor@jviladoms.cat",
+        "telefon": "",
+        "poblacio": "Girona"
+    },
+    {
+        "nom": "Pau",
+        "cognoms": "Medina Vázquez",
+        "correu": "pau@jviladoms.cat",
+        "telefon": "600111222",
+        "poblacio": "Lleida"
+    }
+]
